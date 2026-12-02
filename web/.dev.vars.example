@@ -1,0 +1,2 @@
+# Copy to .dev.vars and fill locally. Never commit the real key.
+OPENAI_API_KEY=""

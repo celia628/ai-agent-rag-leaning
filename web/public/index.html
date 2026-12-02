@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recall · 把读过的，变成记住的</title><link rel="stylesheet" href="style.css"></head><body>
+<aside><a class="brand" href="/">r<span>e</span>call<i>学习评估助手</i></a><div class="side-label">YOUR LEARNING SPACE</div><nav id="steps"></nav><div class="side-bottom"><span class="dot"></span>为主动回忆而设计<p>资料有依据，学习有反馈。</p><small>AI 评估仅供学习参考</small></div></aside>
+<main><header><span>学习工作台 <b>/</b> <span id="breadcrumb">开始新一轮学习</span></span><button id="mode" class="pill">本地示例 · 切换真实 AI</button></header>
+<section class="hero"><div class="eyebrow">READ. RECALL. UNDERSTAND.</div><h1>把读过的，<br>变成<span>记住的。</span></h1><p>从你的资料中整理知识，用主动回忆发现盲点。<br>不止看懂，更要真正掌握。</p><div class="hero-meta">知识整理 <span>→</span> 来源检索 <span>→</span> 回忆自测 <span>→</span> 学习复盘</div></section>
+<div id="notice" role="status" aria-live="polite"></div><section id="book"></section><section id="workspace"></section>
+<footer><span>RECALL / LEARNING BY REMEMBERING</span><span>知识来自你的资料，进步来自每一次回忆。</span></footer></main>
+
+<dialog id="settings"><form method="dialog"><button class="close" aria-label="关闭">×</button></form><h2>选择体验方式</h2><p>面试官可直接使用本地示例，无需密钥。真实 AI 需填写你自己的 OpenAI API Key，费用由你的 API 账户承担。</p><label for="apiKey">OpenAI API Key<input type="password" id="apiKey" autocomplete="off" spellcheck="false" placeholder="sk-…"></label><p>密钥仅保留于当前页面内存，刷新或切回示例后清除；请求时会经过本站后端转发至 OpenAI，应用不存储密钥。请仅在信任本站时使用。</p><div class="actions"><button id="demoMode" class="secondary">本地示例</button><button id="liveMode">使用我的 API</button></div><p id="settingsError" role="alert"></p></dialog>
+<script type="module" src="app.js"></script></body></html>
